@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply dark:bg-gray-800 dark:text-gray-200 min-h-dvh flex flex-col;
+}
+
+select {
+    background-image: none;
+}
+
+.container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.btn {
+    @apply border-2 border-gray-400 px-4 py-2;
+}
+
+.btn.special {
+    @apply rounded-tl-xl rounded-br-xl rounded-tr-sm rounded-bl-sm block max-w-max;
+}
+
+.btn.special:hover {
+    @apply border-indigo-400 text-gray-300  rounded-tr-xl rounded-bl-xl;
+    @apply transition-all duration-200 ease-in-out;
+}
+
+.btn.special:focus {
+    @apply border-indigo-950 bg-slate-900 text-white;
+}
+
+.btn.special.delete {
+    @apply bg-rose-600 hover:bg-rose-700 text-white;
+}
+
+.my_label {
+    @apply block w-full mb-4 text-lg font-semibold text-gray-900 dark:text-white;
+}
