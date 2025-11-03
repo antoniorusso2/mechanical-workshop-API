@@ -11,23 +11,15 @@
 
         <!-- Email Address -->
         <div>
-            <x-forms.input-label for="email" :value="__('Email')" />
-            <x-forms.inputs.text
-                id="email"
-                class="block mt-1 w-full"
-                type="email"
-                name="email"
-                :value="old('email')"
-                required
-                autofocus
-            />
-            <x-forms.input-error :messages="$errors->get('email')" class="mt-2" />
+            <x-input-label for="email" :value="__('Email')" />
+            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required autofocus />
+            <x-input-error :messages="$errors->get('email')" class="mt-2" />
         </div>
 
         <div class="flex items-center justify-end mt-4">
-            <x-buttons.primary>
+            <x-primary-button>
                 {{ __('Email Password Reset Link') }}
-            </x-buttons.primary>
+            </x-primary-button>
         </div>
     </form>
 </x-guest-layout>

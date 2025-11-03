@@ -1,10 +1,6 @@
-import "./bootstrap";
-import Alpine from "alpinejs";
-import initCarousel from "./carousel.js";
+import './bootstrap';
 
-document.addEventListener("DOMContentLoaded", () => {
-    initCarousel();
-});
+import Alpine from 'alpinejs';
 
 window.Alpine = Alpine;
 

@@ -14,9 +14,9 @@
             @csrf
 
             <div>
-                <x-buttons.primary>
+                <x-primary-button>
                     {{ __('Resend Verification Email') }}
-                </x-buttons.primary>
+                </x-primary-button>
             </div>
         </form>
 
